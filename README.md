@@ -74,6 +74,3 @@ python main.py
 * Backtest trading strategy performance
 * Integrate with real-time data pipeline
 
-## Resume Statement
-
-Developed a Markov Chain-based model to identify market regimes and generate trading signals using transition probabilities.
